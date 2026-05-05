@@ -1,6 +1,6 @@
 ---
 title: "Final Client Package"
-subtitle: "Proposal Presentation"
+subtitle: " Sino Yoga Proposal Presentation"
 author: "Stephanie Gutierrez, Marlen Garcia, Erika Barajas, Abby Ortiz"
 institute: "IBM 6530 Cal Poly Pomona"
 date: "`r Sys.Date()`"
@@ -9,7 +9,7 @@ format:
     theme: serif
     width: 1600
     height: 900
-    footer: Title of Your Project
+    footer: Sino Yoga
     transition: slide
     transition-speed: default
     incremental: false
@@ -30,23 +30,10 @@ execute:
   freeze: auto
 ---
 
-## Quarto
+## Deliverable 1
 
-Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+### Big Query Source
 
-## Running Code
+## Deliverable 2
 
-When you click the **Render** button a document will be generated that includes both content and the output of embedded code. You can embed code like this:
-
-```{r}
-1 + 1
-```
-
-You can add options to executable code like this
-
-```{r}
-#| echo: false
-2 * 2
-```
-
-The `echo: false` option disables the printing of code (only output is displayed).
+## Deliverable 3
