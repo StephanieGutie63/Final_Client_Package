@@ -34,6 +34,13 @@ execute:
 
 ### Big Query Source
 
+### KPI Logic & Controls
+
+### Definitions & Caveats
+
+
+### Stakeholder Layout
+
 ## Deliverable 2
 
 ## Deliverable 3
