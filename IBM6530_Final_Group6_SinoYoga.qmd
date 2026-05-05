@@ -1,8 +1,8 @@
 ---
 title: "Final Client Package"
 subtitle: "Proposal Presentation"
-author: "Joe Doe"
-institute: "IBM 6400, Cal Poly Pomona"
+author: "Stephanie Gutierrez, Marlen Garcia, Erika Barajas, Abby Ortiz"
+institute: "IBM 6530 Cal Poly Pomona"
 date: "`r Sys.Date()`"
 format: 
   revealjs:
